@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Storyteller Tactics</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="brand">Storyteller Tactics</h1>
+      <nav class="main-nav">
+        <button id="nav-home" class="nav-btn">Home</button>
+        <button id="nav-bank" class="nav-btn">Story Bank</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Home / Tactics Grid -->
+    <section id="home-section">
+      <div class="controls">
+        <div id="filters" class="filters"></div>
+      </div>
+      <div id="cards-grid" class="cards-grid" aria-live="polite"></div>
+    </section>
+
+    <!-- Tactic Detail -->
+    <section id="detail-section" class="hidden"></section>
+
+    <!-- Editor Guided -->
+    <section id="editor-section" class="hidden"></section>
+
+    <!-- Recipe Runner -->
+    <section id="recipe-runner-section" class="hidden"></section>
+
+    <!-- Preview / Save -->
+    <section id="preview-section" class="hidden"></section>
+
+    <!-- Story Bank List -->
+    <section id="bank-section" class="hidden"></section>
+
+    <!-- Story Detail -->
+    <section id="bank-detail-section" class="hidden"></section>
+  </main>
+
+  <script src="data/tactics.js"></script>
+  <script src="app.js" type="module"></script>
+</body>
+</html>

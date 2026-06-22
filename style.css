@@ -1,0 +1,121 @@
+:root{
+  --color-bg:#FFFDF5;
+  --color-surface:#F5F0E8;
+  --color-surface2:#EDE8DC;
+  --color-border:#D9D2C0;
+  --color-primary:#FF5C1A;
+  --color-primary-h:#E64D0F;
+  --color-accent:#F5C842;
+  --color-text:#1A1A1A;
+  --color-muted:#6B6459;
+  --color-success:#2E7D32;
+  --color-danger:#C62828;
+  --color-recipe:#FF5C1A;
+
+  --cat-concept:#FF5C1A;
+  --cat-explore:#0891B2;
+  --cat-character:#D97706;
+  --cat-function:#059669;
+  --cat-structure:#DC2626;
+  --cat-style:#7C3AED;
+  --cat-organise:#0F766E;
+
+  --radius:8px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--color-bg);
+  color:var(--color-text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.container{max-width:980px;margin:0 auto;padding:20px}
+.site-header{border-bottom:1px solid var(--color-border);background:var(--color-bg)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:'Playfair Display', serif;margin:10px 0;font-size:1.4rem;color:var(--color-text)}
+.main-nav{display:flex;gap:8px}
+.nav-btn{background:transparent;border:1px solid transparent;padding:8px 12px;border-radius:6px;cursor:pointer;color:var(--color-muted)}
+.nav-btn:hover{color:var(--color-text)}
+
+.controls{display:flex;align-items:center;justify-content:space-between;margin:12px 0}
+.filters{display:flex;flex-wrap:wrap;gap:8px}
+.filter-btn{background:var(--color-surface2);border:1px solid var(--color-border);padding:6px 10px;border-radius:999px;cursor:pointer;color:var(--color-text);font-weight:600}
+.filter-btn.active{background:var(--color-primary);color:#fff;border-color:var(--color-primary)}
+
+.cards-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.card{background:var(--color-surface);border:1px solid var(--color-border);padding:14px;border-radius:8px;display:flex;flex-direction:column;gap:8px;cursor:pointer}
+.card h3{margin:0;font-size:1.05rem;font-family:'Playfair Display', serif}
+.card p{margin:0;color:var(--color-muted);font-size:0.95rem}
+.badge{display:inline-block;padding:4px 8px;border-radius:999px;font-size:0.8rem;font-weight:700}
+
+.badge--concept{background:var(--cat-concept);color:#fff}
+.badge--explore{background:var(--cat-explore);color:#fff}
+.badge--character{background:var(--cat-character);color:#fff}
+.badge--function{background:var(--cat-function);color:#fff}
+.badge--structure{background:var(--cat-structure);color:#fff}
+.badge--style{background:var(--cat-style);color:#fff}
+.badge--organise{background:var(--cat-organise);color:#fff}
+
+.tagline{color:var(--color-muted);font-size:0.92rem}
+.is-desert{font-size:0.95rem}
+
+.hidden{display:none}
+
+/* Detail, editor and preview styles */
+.detail-card{background:var(--color-surface);border:1px solid var(--color-border);padding:18px;border-radius:10px}
+.meta{display:flex;gap:10px;align-items:center;margin-bottom:8px}
+.when-to-use{color:var(--color-muted);margin:8px 0}
+.btn-primary{background:var(--color-primary);color:#fff;border:none;padding:10px 14px;border-radius:8px;cursor:pointer}
+.btn-ghost{background:transparent;border:1px solid var(--color-border);padding:8px 12px;border-radius:8px;cursor:pointer}
+
+.editor{margin-top:16px}
+.editor-header{margin-bottom:12px}
+.question-label{font-weight:700;margin-bottom:6px}
+.question-block{display:flex;flex-direction:column;gap:8px;padding-bottom:12px;border-bottom:1px solid var(--color-border)}
+.question-block:last-of-type{border-bottom:none;padding-bottom:0}
+.input-textarea{width:100%;min-height:96px;padding:10px;border-radius:8px;border:1px solid var(--color-border);background:var(--color-surface2);resize:vertical}
+.editor-controls{display:flex;justify-content:space-between;align-items:center;margin-top:10px}
+.progress{height:8px;background:var(--color-surface2);border-radius:999px;overflow:hidden}
+.progress > i{display:block;height:100%;background:var(--color-primary);width:0%}
+.editor-layout{display:grid;gap:20px}
+.editor-layout__form{display:flex;flex-direction:column;gap:18px}
+.editor-layout__preview{display:flex;flex-direction:column;gap:16px}
+.card-live-preview{background:var(--color-surface);border:1px solid var(--color-border);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:14px;min-height:260px}
+.card-live-preview h3{margin:0;font-family:'Playfair Display', serif;font-size:1.3rem;line-height:1.2}
+.card-live-preview .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.card-live-preview .preview{background:var(--color-surface2);border:1px solid var(--color-border);border-radius:12px;padding:14px;flex:1;white-space:pre-wrap;overflow-wrap:break-word;color:var(--color-text)}
+@media(min-width:768px){
+  .editor-layout{grid-template-columns:1fr 1fr}
+}
+
+.preview{white-space:pre-wrap;background:var(--color-surface2);padding:14px;border-radius:8px;border:1px solid var(--color-border)}
+.form-row{display:flex;gap:10px;align-items:center;margin:10px 0}
+.title-input{flex:1;padding:10px;border-radius:8px;border:1px solid var(--color-border);background:white}
+
+.bank-list{display:flex;flex-direction:column;gap:10px}
+.bank-item{background:var(--color-surface);border:1px solid var(--color-border);padding:12px;border-radius:8px;display:flex;justify-content:space-between;align-items:center}
+.muted{color:var(--color-muted);font-size:0.9rem}
+
+/* Recipe Runner — accordion styles */
+.recipe-accordion{display:flex;flex-direction:column;gap:12px;margin:16px 0}
+.recipe-card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:10px;overflow:hidden}
+.recipe-card__header{display:flex;justify-content:space-between;align-items:center;padding:14px;gap:12px}
+.recipe-card__status{font-size:0.9rem;font-weight:600}
+.recipe-card--active{border:2px solid var(--color-primary)}
+.recipe-card--active .recipe-card__header{background:var(--color-primary);color:#fff}
+.recipe-card--active .recipe-card__header .badge{opacity:0.9}
+.recipe-card--completed .recipe-card__header{opacity:0.6}
+.recipe-card--pending .recipe-card__header{opacity:0.4}
+.recipe-card__body{display:flex;flex-direction:column;padding:14px;border-top:1px solid var(--color-border)}
+.recipe-card__summary{padding:14px;background:var(--color-surface2);border-radius:8px}
+.recipe-summary{display:flex;flex-direction:column;gap:16px;margin:16px 0}
+.recipe-summary__item{background:var(--color-surface);border:1px solid var(--color-border);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.recipe-summary__item-title{font-weight:700}
+
+@media(min-width:900px){
+  .brand{font-size:1.8rem}
+}
